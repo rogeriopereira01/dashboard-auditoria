@@ -24,7 +24,7 @@ st.markdown("---")
 # LEITURA DA PLANILHA
 # =====================================
 
-arquivo =r"O:\05. CATERPILLAR\07 - KPIS\KPI - ARQUIVO DIGITAL\Dashboard_Auditoria\Auditoria.xlsx"
+arquivo = "Auditoria.xlsx"
 
 df = pd.read_excel(arquivo)
 
